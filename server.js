@@ -36,7 +36,7 @@ app.get("/", async (req, res) => {
 });
 
 // GET /fruits/new - Route to take you to the create a page for a new fruit
-app.get("/fruits/new", (req, res) => {
+app.get("/fruits/new", async (req, res) => {
   res.render("fruits/new.ejs");
 });
 
